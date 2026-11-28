@@ -50,6 +50,7 @@ but then the collection wont look compact
 
 ### Advanced Topics
 - [A Taste of Analytic Number Theory](https://www.cmi.ac.in/~ayannath/olympiad-analytic-nt.pdf)
+- [Binary digit sums and the 2-adic valuation of Catalan numbers (Hindi / English)](https://lmo0317.github.io/modumath-probability-lab/hi/catalan-carries/?utm_source=goa_olympiad_catalan) — prove a valuation formula and use it to count indices with a prescribed power of two.
 
 ### miscellaneous
 - [Cyclotomic Polynomials in Number Theory](https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvYy84LzMxZGEwZGU0MWYzYWQ3YzQ0Njk5M2FjMTY3MzQ1YmMzYjRmMTE4&rn=Q3ljbG90b21pYyBQb2x5bm9taWFscy5wZGY=)
